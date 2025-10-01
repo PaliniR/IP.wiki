@@ -1,3 +1,2 @@
-Hello is Klim from Vetlyjanka
+Привет я Клим из Ветлужанки
 
-Welcome to the IP wiki!
