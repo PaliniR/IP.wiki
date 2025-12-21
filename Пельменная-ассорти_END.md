@@ -1,1 +1,1 @@
-[index.html](https://github.com/user-attachments/files/24281087/index.html)
+file:///C:/Users/Dima_/OneDrive/Desktop/before_29/index.html
